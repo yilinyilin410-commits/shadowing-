@@ -1,0 +1,6 @@
+{
+  "name": "Video Shadowing App",
+  "description": "A lightweight web app for English video shadowing with synced subtitles and recording functionality.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

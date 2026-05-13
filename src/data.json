@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "start_time": 0.5,
+    "end_time": 3.2,
+    "english": "Welcome to our channel.",
+    "chinese": "欢迎来到我们的频道。",
+    "difficulty": 1
+  },
+  {
+    "id": 2,
+    "start_time": 3.5,
+    "end_time": 7.0,
+    "english": "Today we're going to learn about effective communication.",
+    "chinese": "今天我们将学习有效的沟通技巧。",
+    "difficulty": 2
+  },
+  {
+    "id": 3,
+    "start_time": 7.5,
+    "end_time": 11.2,
+    "english": "Shadowing is one of the best ways to improve your fluency.",
+    "chinese": "跟读是提高流利度的最佳方法之一。",
+    "difficulty": 1
+  },
+  {
+    "id": 4,
+    "start_time": 11.5,
+    "end_time": 15.0,
+    "english": "Try to follow my rhythm and intonation as closely as possible.",
+    "chinese": "尽量模仿我的节奏和语调。",
+    "difficulty": 3
+  },
+  {
+    "id": 5,
+    "start_time": 15.5,
+    "end_time": 18.2,
+    "english": "Don't worry about being perfect at first.",
+    "chinese": "刚开始时不要担心是否完美。",
+    "difficulty": 1
+  },
+  {
+    "id": 6,
+    "start_time": 18.5,
+    "end_time": 22.0,
+    "english": "Consistency is the key to mastering any new language.",
+    "chinese": "坚持是掌握任何新语言的关键。",
+    "difficulty": 2
+  }
+]
